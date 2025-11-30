@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NeonMarket | Premium Tech</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html" class="logo">Neon<span>Market</span></a>
+            <div class="nav-links">
+                <a href="index.html" class="active">Shop</a>
+                <a href="cart.html" class="cart-icon">
+                    Cart <span id="cart-count" class="cart-count">0</span>
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Future Tech, Today.</h1>
+        <p>Discover the latest in cyberpunk aesthetics and next-gen hardware. Curated for the visionaries.</p>
+        <a href="#products" class="btn">Explore Collection</a>
+    </section>
+
+    <main class="container" id="products">
+        <div id="product-list" class="product-grid">
+            <!-- Products will be loaded here via JS -->
+            <div style="grid-column: 1/-1; text-align: center; padding: 2rem;">
+                Loading products...
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 NeonMarket. All rights reserved.</p>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
